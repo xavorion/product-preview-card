@@ -1,0 +1,93 @@
+@import url(https://fonts.googleapis.com/css?family=Fraunces:100,200,300,regular,500,600,700,800,900,100italic,200italic,300italic,italic,500italic,600italic,700italic,800italic,900italic);
+@import url(https://fonts.googleapis.com/css?family=Montserrat:100,200,300,regular,500,600,700,800,900,100italic,200italic,300italic,italic,500italic,600italic,700italic,800italic,900italic);
+*,
+*::after,
+*::before {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  height: 100vh;
+  font-family: "Montserrat", sans-serif;
+  font-size: 0.875rem;
+  background-color: hsl(30, 38%, 92%);
+}
+
+.container {
+  width: min(21.8325rem, 90%);
+  margin: 0 auto;
+  background-color: hsl(0, 0%, 100%);
+  border-radius: 0.625rem;
+}
+.container figure {
+  width: min(21.8325rem, 100%);
+}
+.container figure img {
+  max-width: 100%;
+  border-radius: 0.625rem 0.625rem 0 0;
+}
+.container .product-content {
+  padding: 2.1875rem 1.875rem;
+}
+.container .product-content .category {
+  color: #6c7289;
+  font-weight: 700;
+  letter-spacing: 0.3785em;
+  text-transform: uppercase;
+  margin-block-end: 1.6875rem;
+}
+.container .product-content .product-title {
+  font-family: "Fraunces", sans-serif;
+  font-size: 1.75rem;
+  margin-block-end: 2rem;
+}
+.container .product-content .product-desc {
+  margin-block-end: 2.1875rem;
+  color: #6c7289;
+}
+.container .product-content .price {
+  margin-block-end: 1.6875rem;
+  vertical-align: middle;
+}
+.container .product-content .price .sale-price {
+  font-size: 1.75rem;
+  font-family: "Fraunces", sans-serif;
+  color: hsl(158, 36%, 37%);
+  font-weight: 900;
+}
+.container .product-content .price .discounted {
+  font-family: "Montserrat", sans-serif;
+  font-weight: 500;
+  font-size: 0.5rem;
+  vertical-align: middle;
+  color: #6c7289;
+}
+.container .product-content button {
+  width: 100%;
+  padding: 1.25rem 1.5625rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: hsl(0, 0%, 100%);
+  background-color: hsl(158, 36%, 37%);
+  border: none;
+  border-radius: 0.625rem;
+  font-weight: 700;
+}
+.container .product-content button svg {
+  margin-inline-end: 0.3125rem;
+}
+.container .product-content button:hover {
+  background-color: hsl(158, 42%, 18%);
+}
+
+.attribution {
+  font-size: 0.6875rem;
+  text-align: center;
+}
+
+.attribution a {
+  color: hsl(228, 45%, 44%);
+}
