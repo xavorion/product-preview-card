@@ -1,0 +1,19 @@
+button {
+  width: 100%;
+  padding: 1.25rem 1.5625rem;
+  display:flex;
+  justify-content: center;
+  align-items: center;
+  color: $white;
+  background-color: $green-500;
+  border: none;
+  border-radius: 0.625rem;
+  font-weight: 700;
+  svg {
+    margin-inline-end: 0.3125rem;
+  }
+
+  &:hover {
+    background-color: $green-700;
+  }
+}

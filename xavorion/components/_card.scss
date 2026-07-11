@@ -1,0 +1,57 @@
+.card {
+  width: min(21.17125rem,80%);
+  margin: 0 auto;
+  background-color: $white;
+  border-radius: $br;
+
+  // Image
+  figure {
+    width: min(21.8325rem, 100%);
+    img {
+      max-width: 100%;
+      border-radius: $br $br 0 0;
+    }
+  }
+
+  .product-content {
+    padding: 2.1875rem 1.875rem;
+
+    // category
+    .category {
+      color: $grey;
+      font-weight: 700;
+      letter-spacing: 0.3785em;
+      text-transform: uppercase;
+      margin-block-end: 1.6875rem;
+    }
+
+    .product-title {
+      font-family: $ff-secondary;
+      font-size: calc($fs-base * 2);
+      margin-block-end: 2rem;
+    }
+
+    .product-desc {
+      margin-block-end: 2.1875rem;
+      color: $grey;
+    }
+    
+    .price {
+      margin-block-end: 1.6875rem;
+      vertical-align: middle;
+      .sale-price {
+        font-size: calc($fs-base * 2);
+        font-family: $ff-secondary;
+        color: $green-500;
+        font-weight: 900;
+      }
+        .discounted {
+          font-family: $ff-base;
+          font-weight: 500;
+          font-size: 0.5rem;
+          vertical-align: middle;
+          color: $grey;
+        }
+    }
+  }
+}
