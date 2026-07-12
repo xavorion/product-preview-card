@@ -1,3 +1,5 @@
+@use 'variables' as *;
+
 @import url(https://fonts.googleapis.com/css?family=Fraunces:100,200,300,regular,500,600,700,800,900,100italic,200italic,300italic,italic,500italic,600italic,700italic,800italic,900italic);
 
 @import url(https://fonts.googleapis.com/css?family=Montserrat:100,200,300,regular,500,600,700,800,900,100italic,200italic,300italic,italic,500italic,600italic,700italic,800italic,900italic);
@@ -11,8 +13,13 @@
 }
 
 body {
-  height: 100vh;
-  font-family: variables.$ff-base;
-  font-size: variables.$fs-base;
-  background-color: variables.$cream;
+  height: max(100vh, 60.8925rem);
+  font-family: $ff-base;
+  font-size: $fs-base;
+  background-color: $cream;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  position: relative;
 }

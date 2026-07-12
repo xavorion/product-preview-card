@@ -1,15 +1,36 @@
+@use '../variables' as *;
+@use '../breakpoints' as bp;
 .card {
   width: min(21.17125rem,80%);
   margin: 0 auto;
   background-color: $white;
   border-radius: $br;
+  display: flex;
+  flex-direction: column;
 
+  @include bp.xl {
+    min-width: 37.5rem;
+    flex-direction: row;
+  }
+  
   // Image
-  figure {
+  picture {
     width: min(21.8325rem, 100%);
+
+    @include bp.xl {
+      width: 18.75rem;
+      flex-shrink: 0;
+    }
+
     img {
       max-width: 100%;
       border-radius: $br $br 0 0;
+
+      @include bp.xl {
+        height: 100%;
+        object-fit: cover;
+        border-radius: $br 0 0 $br;
+      }
     }
   }
 
@@ -23,12 +44,17 @@
       letter-spacing: 0.3785em;
       text-transform: uppercase;
       margin-block-end: 1.6875rem;
+      font-size: 0.75rem;
     }
 
     .product-title {
       font-family: $ff-secondary;
       font-size: calc($fs-base * 2);
       margin-block-end: 2rem;
+
+      @include bp.xl {
+        font-size: calc($fs-base + 1.3125rem);
+      }
     }
 
     .product-desc {

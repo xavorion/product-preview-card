@@ -27,12 +27,18 @@
   </head>
   <body>
     <article class="card">
-      <figure>
+      <picture>
+        <!-- Desktop View -->
+        <source
+          media="(min-width: 75em)"
+          srcset="images/image-product-desktop.jpg"
+        />
+        <!-- Mobile -->
         <img
           src="images/image-product-mobile.jpg"
           alt="Gabrielle Essence Eau De Parfum"
         />
-      </figure>
+      </picture>
       <section class="product-content">
         <p class="category">Perfume</p>
         <h2 class="product-title">Gabrielle Essence Eau De Parfum</h2>
